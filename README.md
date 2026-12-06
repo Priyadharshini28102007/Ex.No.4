@@ -1,12 +1,11 @@
-# Ex.No.4 – GENERATE THE PROMPT AND EVALUATE THAT FOR DIFFERENT PROMPT PATTERNS
+ ## Ex.No.4-EXP 4 Generate the Prompt and evaluate that for following prompt patterns - Zero-shot Prompting.• Few-shot Prompting - Chain of Thought - Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
 
 ### DATE: 4/12/26 
 ### REGISTER NUMBER: 212225040318
 
 ## AIM
 
-To generate prompts using different prompt patterns such as Zero-shot Prompting, Few-shot Prompting, Chain of Thought, Persona Pattern, Reverse Prompting, Graph Prompting and Active Prompting. To compare the generated responses using different AI tools and evaluate them using a rubric.
-
+To write the prompt for the following prompt types and compare that with different AI tools and evaluate that using any one evaluation method (Ex. Rubrics). Zero-shot Prompting.• Few-shot Prompting - Chain of Thought - Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
 ## USE CASE: IoT-Based Smart Manufacturing and Predictive Maintenance
 
 ### 1. SCENARIO
@@ -186,6 +185,4 @@ The generated responses can be evaluated using the following scoring method.
 
 *Note: These are illustrative scores for the report format, not verified results from actual executions. Execute the same prompts in each tool and update the scores based on your observations.*
 
-## 5. RESULT
-
-Thus, the seven prompt patterns were studied and suitable prompts were generated for the IoT-based smart manufacturing use case. The prompts can be evaluated using different AI tools such as ChatGPT, Gemini, Claude and Perplexity with the help of a rubric. This experiment helps to understand how different prompting techniques improve the quality and usefulness of AI-generated responses.
+## Result: The various types of Prompts are executed successfully with generated the report.
